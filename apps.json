@@ -1,0 +1,19 @@
+[
+  { "nombre": "AK47 Deportes", "codigo": "7210612", "categoria": "Deportes" },
+  { "nombre": "Gee Sports", "codigo": "6666423", "categoria": "Deportes" },
+
+  { "nombre": "TV Clasica 100", "codigo": "4303057", "categoria": "TV" },
+
+  { "nombre": "FA Plus", "codigo": "6137862", "categoria": "Peliculas" },
+  { "nombre": "Netfly", "codigo": "9434281", "categoria": "Peliculas" },
+
+  { "nombre": "TDT Chile", "codigo": "4638055", "categoria": "Nacional" },
+
+  { "nombre": "Share TV+", "codigo": "4149017", "categoria": "IPTV" },
+  { "nombre": "Telelatino", "codigo": "5345168", "categoria": "IPTV" },
+  { "nombre": "LiveGO", "codigo": "1776918", "categoria": "IPTV" },
+  { "nombre": "Streamflix", "codigo": "5039546", "categoria": "IPTV" },
+
+  { "nombre": "NetGuard Pro", "codigo": "5688991", "categoria": "Herramientas" },
+  { "nombre": "Xuper VPN", "codigo": "8330799", "categoria": "Herramientas" }
+]
